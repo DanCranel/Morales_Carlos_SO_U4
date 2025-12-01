@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class CifradoCesar {
 
     // Método para encriptar usando cifrado César
+	
     public static String encriptar(String texto, int clave) {
         StringBuilder resultado = new StringBuilder();
 
